@@ -1,0 +1,44 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+.unlazy/
+.unlazy-hook-state.json
+*.sqlite
+sandbox/ca/
+
+.env
+data/market/
+
+# Pesados / generados
+panel/node_modules/
+panel/dist/
+training/.venv/
+training/adapters/
+training/data/
+training/__pycache__/
+*.log
+
+# Entrenamiento: la caché de estados se regenera sola (cientos de MB)
+training/laya_cache/
+# de cada ejecución se guarda la historia (log, generaciones, campeona, vidas); no lo efímero
+training/laya_runs/**/live.json
+training/laya_runs/**/live.json.tmp
+training/laya_runs/**/progress.json.tmp
+training/laya_runs/**/stdout.txt
+training/laya_runs/**/stderr.txt
+training/laya_runs/**/STOP
+*.safetensors
+
+# Universo sin sesgo: se regenera con scripts/fetch_pit.py (~150 MB)
+data/pit/prices.parquet
+data/news/*.parquet
+data/news/*.log
+
+# Despliegue a Ollama (training/deploy.py): modelo fusionado, GGUF y conversor descargado
+training/merged/
+training/gguf/
+training/Modelfile.*
+training/convert_hf_to_gguf.py
+
+# la IA entrenada sí se publica (por Git LFS)
+!modelos/**/*.safetensors

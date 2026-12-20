@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[08:09:11] ejecución 20260925-0808 · device cuda · 100000.0 h máx
+[08:09:12] referencia cash: val 13.52 € · test 13.00 €
+[08:09:13] referencia index: val 15.12 € · test 13.96 €

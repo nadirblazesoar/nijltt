@@ -1,0 +1,27 @@
+{
+  "_source": {
+    "catalog": "openrouter_models_raw.json = GET https://openrouter.ai/api/v1/models (público), descargado 2026-09-11; precios en USD por token (prompt/completion)",
+    "fees": "https://openrouter.ai/docs/faq — compra de créditos con Stripe: 5.5% (mínimo $0.80); free models: 50 req/día sin créditos, 1000 req/día con >= $10 comprados; 20 req/min en free",
+    "retrieved": "2026-09-11"
+  },
+  "currency": "USD",
+  "purchase_fee_rate": 0.055,
+  "purchase_fee_min_usd": 0.8,
+  "min_purchase_usd": 5.0,
+  "auto_topup": {
+    "enabled": true,
+    "threshold_usd": 1.0,
+    "amount_usd": 5.0
+  },
+  "free_models": {
+    "per_day_without_credits": 50,
+    "per_day_with_credits": 1000,
+    "credits_threshold_usd": 10.0,
+    "per_minute": 20
+  },
+  "upstream": {
+    "_note": "El proveedor real (freellmapi) enruta mejor con su modelo 'auto' (cadena de reserva): elige el modelo sano y más rápido con fallback, en vez de clavar un proveedor que se satura. La IA nunca ve esto y SIGUE pagando el precio real del modelo de OpenRouter que pidió; solo cambia quién responde por detrás.",
+    "default": "auto",
+    "map": {}
+  }
+}
